@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Прайс-лист на ремонт техники — INFERNO</title>
+  <meta name="description" content="Прайс ремонта смартфонов, ноутбуков, телевизоров и бытовой техники.">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Unbounded:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#content">К содержанию</a>
+  <div class="topbar">
+    <div class="wrap">
+      <span>Москва · приём в сервисе и выезд мастера · ежедневно 9:00–21:00</span>
+      <span>м. Таганская</span>
+    </div>
+  </div>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="logo" href="index.html">
+        <span class="logo-mark">IN</span>
+        <span>INFERNO<small>ремонт техники в Москве</small></span>
+      </a>
+      <nav class="nav" aria-label="Основное меню">
+        <a href="index.html">Главная</a>
+        <a href="uslugi.html">Услуги</a>
+        <a href="ceny.html" aria-current="page">Прайс</a>
+        <a href="o-servise.html">О сервисе</a>
+        <a href="kontakty.html">Контакты</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn-primary" href="kontakty.html">Заявка</a>
+        <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="page-hero">
+      <div class="wrap">
+        <p class="crumbs"><a href="index.html">Главная</a> / Прайс</p>
+        <h1>Прайс-лист</h1>
+        <p class="lead">Ориентиры по стоимости ремонта. Итоговую сумму подтверждаем после диагностики.</p>
+        <div class="note">Цены представлены для ознакомления. Если вашей модели нет в списке, оставьте заявку — с вами свяжутся и подробнее проконсультируют.</div>
+        <div class="note">На смартфоны цена обычно включает работу и деталь. На ноутбуки, телевизоры и бытовую технику указана стоимость работы мастера без запчасти, если в строке не сказано иное. Диагностика бесплатна при ремонте.</div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="toolbar">
+          <div class="tabs" role="tablist" aria-label="Категории прайса">
+            <button class="tab is-active" type="button" data-price-tab="all">Все</button>
+            <button class="tab" type="button" data-price-tab="phones">Смартфоны</button>
+            <button class="tab" type="button" data-price-tab="laptops">Ноутбуки</button>
+            <button class="tab" type="button" data-price-tab="tv">Телевизоры</button>
+            <button class="tab" type="button" data-price-tab="wash">Стиральные машины</button>
+            <button class="tab" type="button" data-price-tab="fridge">Холодильники</button>
+            <button class="tab" type="button" data-price-tab="extra">Выезд и сервис</button>
+          </div>
+          <input class="search" type="search" data-price-search placeholder="Найти услугу или модель" aria-label="Поиск по прайсу">
+        </div>
+        <p class="note" data-price-empty hidden>По этому запросу ничего не нашлось. Попробуйте другую модель или услугу.</p>
+
+        <section class="price-block" data-price-group="phones">
+          <h2>Смартфоны</h2>
+          <p class="muted">Работа и деталь. OLED — качественный аналог, оригинал — модуль производителя.</p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>Услуга</th><th>Срок</th><th>Гарантия</th><th>Цена</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Диагностика смартфона при ремонте</td><td>20–30 мин</td><td>—</td><td class="price">0 ₽</td></tr>
+                <tr><td>Диагностика при отказе от ремонта</td><td>20–30 мин</td><td>—</td><td class="price">990 ₽</td></tr>
+                <tr><td>Замена экрана iPhone 11, OLED</td><td>1–2 ч</td><td>6 мес.</td><td class="price">6 900 ₽</td></tr>
+                <tr><td>Замена экрана iPhone 12, OLED</td><td>1–2 ч</td><td>6 мес.</td><td class="price">9 900 ₽</td></tr>
+                <tr><td>Замена экрана iPhone 13, OLED</td><td>1–2 ч</td><td>6 мес.</td><td class="price">12 900 ₽</td></tr>
+                <tr><td>Замена экрана iPhone 14, OLED</td><td>1–2 ч</td><td>6 мес.</td><td class="price">14 900 ₽</td></tr>
+                <tr><td>Замена экрана iPhone 15, OLED</td><td>1–3 ч</td><td>6 мес.</td><td class="price">18 900 ₽</td></tr>
+                <tr><td>Замена экрана iPhone 15 Pro, OLED</td><td>2–3 ч</td><td>6 мес.</td><td class="price">24 900 ₽</td></tr>
+                <tr><td>Замена экрана iPhone 16, OLED</td><td>2–3 ч</td><td>6 мес.</td><td class="price">22 900 ₽</td></tr>
+                <tr><td>Замена экрана iPhone 16 Pro, OLED</td><td>2–4 ч</td><td>6 мес.</td><td class="price">28 900 ₽</td></tr>
+                <tr><td>Замена экрана iPhone 17, OLED</td><td>2–4 ч</td><td>6 мес.</td><td class="price">29 900 ₽</td></tr>
+                <tr><td>Замена экрана iPhone 17 Pro, OLED</td><td>2–4 ч</td><td>6 мес.</td><td class="price">34 900 ₽</td></tr>
+                <tr><td>Замена экрана iPhone 13, оригинал</td><td>2–4 ч</td><td>12 мес.</td><td class="price">16 900 ₽</td></tr>
+                <tr><td>Замена экрана iPhone 15, оригинал</td><td>2–4 ч</td><td>12 мес.</td><td class="price">25 900 ₽</td></tr>
+                <tr><td>Замена экрана iPhone 16 Pro Max, оригинал</td><td>3–5 ч</td><td>12 мес.</td><td class="price">42 900 ₽</td></tr>
+                <tr><td>Замена экрана iPhone 17 Pro Max, оригинал</td><td>3–5 ч</td><td>12 мес.</td><td class="price">48 900 ₽</td></tr>
+                <tr><td>Переклейка стекла iPhone, матрица цела</td><td>1 день</td><td>6 мес.</td><td class="price">от 4 900 ₽</td></tr>
+                <tr><td>Замена аккумулятора iPhone 11, аналог</td><td>40 мин</td><td>6 мес.</td><td class="price">3 900 ₽</td></tr>
+                <tr><td>Замена аккумулятора iPhone 13, аналог</td><td>40 мин</td><td>6 мес.</td><td class="price">5 900 ₽</td></tr>
+                <tr><td>Замена аккумулятора iPhone 15, аналог</td><td>40–60 мин</td><td>6 мес.</td><td class="price">7 900 ₽</td></tr>
+                <tr><td>Замена аккумулятора iPhone 16, аналог</td><td>40–60 мин</td><td>6 мес.</td><td class="price">8 900 ₽</td></tr>
+                <tr><td>Замена аккумулятора iPhone 15, оригинал</td><td>1–2 ч</td><td>12 мес.</td><td class="price">15 900 ₽</td></tr>
+                <tr><td>Замена аккумулятора iPhone 17, оригинал</td><td>1–2 ч</td><td>12 мес.</td><td class="price">17 900 ₽</td></tr>
+                <tr><td>Замена экрана Xiaomi Redmi, работа и деталь</td><td>1–2 ч</td><td>6 мес.</td><td class="price">от 3 490 ₽</td></tr>
+                <tr><td>Замена экрана Samsung Galaxy A, работа и деталь</td><td>1–2 ч</td><td>6 мес.</td><td class="price">от 4 900 ₽</td></tr>
+                <tr><td>Замена экрана Samsung Galaxy S, работа и деталь</td><td>1–3 ч</td><td>6 мес.</td><td class="price">от 9 900 ₽</td></tr>
+                <tr><td>Замена аккумулятора Android-смартфона</td><td>40–70 мин</td><td>6 мес.</td><td class="price">от 2 900 ₽</td></tr>
+                <tr><td>Замена разъёма зарядки</td><td>1–2 ч</td><td>3 мес.</td><td class="price">от 1 900 ₽</td></tr>
+                <tr><td>Замена основной камеры</td><td>1–2 ч</td><td>6 мес.</td><td class="price">от 2 400 ₽</td></tr>
+                <tr><td>Замена динамика или микрофона</td><td>40–90 мин</td><td>3 мес.</td><td class="price">от 1 500 ₽</td></tr>
+                <tr><td>Восстановление после попадания влаги</td><td>1–3 дня</td><td>1 мес.</td><td class="price">от 2 900 ₽</td></tr>
+                <tr><td>Замена заднего стекла iPhone</td><td>2–4 ч</td><td>6 мес.</td><td class="price">от 4 500 ₽</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="price-block" data-price-group="laptops">
+          <h2>Ноутбуки</h2>
+          <p class="muted">Стоимость работы. Комплектующие оплачиваются отдельно, кроме чистки и программных работ.</p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>Услуга</th><th>Срок</th><th>Гарантия</th><th>Цена</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Диагностика ноутбука при ремонте</td><td>30–60 мин</td><td>—</td><td class="price">0 ₽</td></tr>
+                <tr><td>Диагностика при отказе от ремонта</td><td>30–60 мин</td><td>—</td><td class="price">1 200 ₽</td></tr>
+                <tr><td>Чистка от пыли и замена термопасты</td><td>1–2 ч</td><td>3 мес.</td><td class="price">от 1 900 ₽</td></tr>
+                <tr><td>Полная разборка и чистка игрового ноутбука</td><td>2–3 ч</td><td>3 мес.</td><td class="price">от 3 500 ₽</td></tr>
+                <tr><td>Замена матрицы</td><td>1–2 ч</td><td>6 мес.</td><td class="price">от 3 500 ₽</td></tr>
+                <tr><td>Замена клавиатуры</td><td>1–2 ч</td><td>6 мес.</td><td class="price">от 1 800 ₽</td></tr>
+                <tr><td>Замена аккумулятора</td><td>30–90 мин</td><td>6 мес.</td><td class="price">от 1 500 ₽</td></tr>
+                <tr><td>Установка SSD / замена накопителя</td><td>1 ч</td><td>6 мес.</td><td class="price">от 1 800 ₽</td></tr>
+                <tr><td>Замена оперативной памяти</td><td>40 мин</td><td>6 мес.</td><td class="price">от 1 200 ₽</td></tr>
+                <tr><td>Замена разъёма питания</td><td>2–4 ч</td><td>3 мес.</td><td class="price">от 2 000 ₽</td></tr>
+                <tr><td>Замена вентилятора</td><td>1–2 ч</td><td>6 мес.</td><td class="price">от 2 200 ₽</td></tr>
+                <tr><td>Ремонт петель и крышки</td><td>1–3 ч</td><td>3 мес.</td><td class="price">от 1 800 ₽</td></tr>
+                <tr><td>Восстановление после залития</td><td>1–3 дня</td><td>1 мес.</td><td class="price">от 2 500 ₽</td></tr>
+                <tr><td>Ремонт материнской платы</td><td>1–3 дня</td><td>3 мес.</td><td class="price">от 4 000 ₽</td></tr>
+                <tr><td>Установка Windows и драйверов</td><td>1–2 ч</td><td>14 дней</td><td class="price">от 1 800 ₽</td></tr>
+                <tr><td>Установка macOS</td><td>2–3 ч</td><td>14 дней</td><td class="price">от 3 500 ₽</td></tr>
+                <tr><td>Удаление вирусов и настройка системы</td><td>1–2 ч</td><td>14 дней</td><td class="price">от 1 500 ₽</td></tr>
+                <tr><td>Восстановление данных с исправного диска</td><td>от 2 ч</td><td>—</td><td class="price">от 3 000 ₽</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="price-block" data-price-group="tv">
+          <h2>Телевизоры</h2>
+          <p class="muted">Стоимость работы без детали. Для подсветки цена зависит от диагонали.</p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>Услуга</th><th>Срок</th><th>Гарантия</th><th>Цена</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Диагностика телевизора при ремонте</td><td>30–40 мин</td><td>—</td><td class="price">0 ₽</td></tr>
+                <tr><td>Замена подсветки, до 43"</td><td>1–2 дня</td><td>6 мес.</td><td class="price">от 2 500 ₽</td></tr>
+                <tr><td>Замена подсветки, 43–50"</td><td>1–3 дня</td><td>6 мес.</td><td class="price">от 4 500 ₽</td></tr>
+                <tr><td>Замена подсветки, 55–65"</td><td>1–3 дня</td><td>6 мес.</td><td class="price">от 6 500 ₽</td></tr>
+                <tr><td>Ремонт блока питания</td><td>1–2 дня</td><td>6 мес.</td><td class="price">от 1 800 ₽</td></tr>
+                <tr><td>Ремонт основной платы</td><td>2–5 дней</td><td>3 мес.</td><td class="price">от 2 500 ₽</td></tr>
+                <tr><td>Замена или ремонт матрицы</td><td>3–10 дней</td><td>3 мес.</td><td class="price">от 4 000 ₽</td></tr>
+                <tr><td>Ремонт платы T-CON</td><td>1–3 дня</td><td>3 мес.</td><td class="price">от 2 200 ₽</td></tr>
+                <tr><td>Замена шлейфа матрицы</td><td>1–2 дня</td><td>3 мес.</td><td class="price">от 1 500 ₽</td></tr>
+                <tr><td>Прошивка Smart TV</td><td>1–2 ч</td><td>1 мес.</td><td class="price">от 1 200 ₽</td></tr>
+                <tr><td>Настройка каналов и Smart TV</td><td>1 ч</td><td>—</td><td class="price">от 900 ₽</td></tr>
+                <tr><td>Ремонт HDMI или Wi‑Fi модуля</td><td>1–3 дня</td><td>3 мес.</td><td class="price">от 1 800 ₽</td></tr>
+                <tr><td>Замена динамиков</td><td>1 день</td><td>3 мес.</td><td class="price">от 1 500 ₽</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="price-block" data-price-group="wash">
+          <h2>Стиральные машины</h2>
+          <p class="muted">Выездной ремонт по Москве. Цена работы без стоимости запчасти.</p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>Услуга</th><th>Срок</th><th>Гарантия</th><th>Цена</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Выезд мастера и диагностика при ремонте</td><td>в день заявки</td><td>—</td><td class="price">0 ₽</td></tr>
+                <tr><td>Диагностика при отказе от ремонта</td><td>30–40 мин</td><td>—</td><td class="price">1 000 ₽</td></tr>
+                <tr><td>Чистка фильтра и устранение засора</td><td>40 мин</td><td>—</td><td class="price">от 1 200 ₽</td></tr>
+                <tr><td>Замена сливного насоса, помпа</td><td>1 ч</td><td>6 мес.</td><td class="price">от 1 700 ₽</td></tr>
+                <tr><td>Замена ТЭНа</td><td>1 ч</td><td>6 мес.</td><td class="price">от 1 800 ₽</td></tr>
+                <tr><td>Замена УБЛ, замка люка</td><td>40–60 мин</td><td>6 мес.</td><td class="price">от 1 600 ₽</td></tr>
+                <tr><td>Замена манжеты люка</td><td>1–1,5 ч</td><td>6 мес.</td><td class="price">от 1 900 ₽</td></tr>
+                <tr><td>Замена амортизаторов</td><td>1 ч</td><td>6 мес.</td><td class="price">от 1 800 ₽</td></tr>
+                <tr><td>Замена приводного ремня</td><td>40 мин</td><td>6 мес.</td><td class="price">от 1 200 ₽</td></tr>
+                <tr><td>Замена щёток двигателя</td><td>1 ч</td><td>6 мес.</td><td class="price">от 1 800 ₽</td></tr>
+                <tr><td>Замена подшипников и сальника</td><td>1 день</td><td>6 мес.</td><td class="price">от 3 900 ₽</td></tr>
+                <tr><td>Замена крестовины барабана</td><td>1 день</td><td>6 мес.</td><td class="price">от 4 200 ₽</td></tr>
+                <tr><td>Ремонт модуля управления</td><td>1–2 дня</td><td>3 мес.</td><td class="price">от 2 500 ₽</td></tr>
+                <tr><td>Замена заливного клапана</td><td>1 ч</td><td>6 мес.</td><td class="price">от 1 500 ₽</td></tr>
+                <tr><td>Замена прессостата</td><td>1 ч</td><td>6 мес.</td><td class="price">от 1 500 ₽</td></tr>
+                <tr><td>Установка и подключение машины</td><td>1 ч</td><td>3 мес.</td><td class="price">от 1 500 ₽</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="price-block" data-price-group="fridge">
+          <h2>Холодильники</h2>
+          <p class="muted">Выездной ремонт. Цена работы без стоимости запчасти и расходников, если не указано иное.</p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>Услуга</th><th>Срок</th><th>Гарантия</th><th>Цена</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Выезд мастера и диагностика при ремонте</td><td>в день заявки</td><td>—</td><td class="price">0 ₽</td></tr>
+                <tr><td>Диагностика при отказе от ремонта</td><td>30–40 мин</td><td>—</td><td class="price">1 000 ₽</td></tr>
+                <tr><td>Замена термостата</td><td>1 ч</td><td>6 мес.</td><td class="price">от 1 400 ₽</td></tr>
+                <tr><td>Замена пускового реле</td><td>40–60 мин</td><td>6 мес.</td><td class="price">от 1 200 ₽</td></tr>
+                <tr><td>Замена уплотнителя двери</td><td>40–70 мин</td><td>6 мес.</td><td class="price">от 1 200 ₽</td></tr>
+                <tr><td>Чистка дренажа No Frost</td><td>40 мин</td><td>1 мес.</td><td class="price">от 1 100 ₽</td></tr>
+                <tr><td>Замена вентилятора</td><td>1 ч</td><td>6 мес.</td><td class="price">от 1 400 ₽</td></tr>
+                <tr><td>Замена ТЭНа оттайки</td><td>1–1,5 ч</td><td>6 мес.</td><td class="price">от 1 500 ₽</td></tr>
+                <tr><td>Ремонт модуля управления</td><td>1–2 ч</td><td>3 мес.</td><td class="price">от 1 800 ₽</td></tr>
+                <tr><td>Устранение утечки хладагента</td><td>1–2 ч</td><td>6 мес.</td><td class="price">от 2 000 ₽</td></tr>
+                <tr><td>Заправка фреоном и вакуумирование</td><td>1–1,5 ч</td><td>6 мес.</td><td class="price">от 2 500 ₽</td></tr>
+                <tr><td>Замена мотор-компрессора</td><td>1,5–3 ч</td><td>12 мес.</td><td class="price">от 2 800 ₽</td></tr>
+                <tr><td>Замена испарителя</td><td>2–3 ч</td><td>6 мес.</td><td class="price">от 2 500 ₽</td></tr>
+                <tr><td>Устранение засора капиллярной трубки</td><td>1–2 ч</td><td>6 мес.</td><td class="price">от 1 800 ₽</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="price-block" data-price-group="extra">
+          <h2>Выезд и сервис</h2>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>Услуга</th><th>Срок</th><th>Гарантия</th><th>Цена</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Курьер по Москве в пределах МКАД</td><td>в день заявки</td><td>—</td><td class="price">500 ₽</td></tr>
+                <tr><td>Курьер при ремонте от 5 000 ₽</td><td>в день заявки</td><td>—</td><td class="price">0 ₽</td></tr>
+                <tr><td>Выезд мастера по бытовой технике в пределах МКАД</td><td>1–3 ч</td><td>—</td><td class="price">0 ₽</td></tr>
+                <tr><td>Выезд за МКАД, до 15 км</td><td>по согласованию</td><td>—</td><td class="price">от 700 ₽</td></tr>
+                <tr><td>Срочный ремонт смартфона в течение 2 часов</td><td>2 ч</td><td>как у базовой услуги</td><td class="price">+30%</td></tr>
+                <tr><td>Ложный вызов мастера</td><td>—</td><td>—</td><td class="price">1 000 ₽</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <div class="faq">
+          <h2>Частые вопросы по цене</h2>
+          <details>
+            <summary>Почему на сайте написано «от»?</summary>
+            <p>Модель, тип детали и сложность разборки меняют сумму. После диагностики называем точную цифру и больше её не поднимаем без новой неисправности.</p>
+          </details>
+          <details>
+            <summary>Можно поставить свою запчасть?</summary>
+            <p>Да, для ноутбуков и бытовой техники. Тогда вы платите только работу, гарантия распространяется на установку.</p>
+          </details>
+          <details>
+            <summary>Оригинал или аналог на телефон?</summary>
+            <p>Аналог дешевле и обычно ставится в день обращения. Оригинал ближе к заводскому качеству и стоит дороже. Оба варианта есть в таблице.</p>
+          </details>
+          <details>
+            <summary>Моей модели нет в прайсе. Что делать?</summary>
+            <p>Оставьте заявку на странице контактов. С вами свяжутся и подробнее проконсультируют по ремонту.</p>
+          </details>
+        </div>
+        <p style="margin-top:18px"><a class="btn btn-primary" href="kontakty.html">Оставить заявку</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <h3>INFERNO</h3>
+        <p>Сервис ремонта техники в Москве. Приём на Таганской и выезд мастера по городу.</p>
+      </div>
+      <div>
+        <h3>Разделы</h3>
+        <p><a href="uslugi.html">Услуги</a><br><a href="ceny.html">Прайс-лист</a><br><a href="o-servise.html">О сервисе</a><br><a href="kontakty.html">Контакты</a></p>
+      </div>
+      <div>
+        <h3>Контакты</h3>
+        <p>Москва, ул. Таганская<br>м. Таганская<br>ежедневно 9:00–21:00</p>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">© 2026 INFERNO. Цены на сайте ориентировочные, итоговая сумма после диагностики. Не является публичной офертой.</div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
